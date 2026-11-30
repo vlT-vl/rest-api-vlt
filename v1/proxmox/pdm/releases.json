@@ -1,5 +1,26 @@
 [
    {
+      "Nome Release": "Proxmox Datacenter Manager 1.1.13",
+      "Versione": "1.1.13",
+      "Codename": "pdm-1.1.13",
+      "Data Rilascio": "2026-11-30",
+      "End Of Support": "Attualmente in supporto"
+   },
+   {
+      "Nome Release": "Proxmox Datacenter Manager 1.1.12",
+      "Versione": "1.1.12",
+      "Codename": "pdm-1.1.12",
+      "Data Rilascio": "2026-11-30",
+      "End Of Support": "Attualmente in supporto"
+   },
+   {
+      "Nome Release": "Proxmox Datacenter Manager 1.1.11",
+      "Versione": "1.1.11",
+      "Codename": "pdm-1.1.11",
+      "Data Rilascio": "2026-11-30",
+      "End Of Support": "Attualmente in supporto"
+   },
+   {
       "Nome Release": "Proxmox Datacenter Manager 1.1.10",
       "Versione": "1.1.10",
       "Codename": "pdm-1.1.10",

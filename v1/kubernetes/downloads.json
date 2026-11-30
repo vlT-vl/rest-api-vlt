@@ -1,5 +1,15 @@
 [
   {
+    "nome": "kubectl v1.37.3 (linux/amd64)",
+    "release": "37.3",
+    "versione": "1.37.3",
+    "tipo": "Binary",
+    "dimensione_file": "61.89 MB",
+    "data_ultimo_aggiornamento": "2026-11-25",
+    "sha256sum": "9a1b55af2795b25dd288dbef62387db9b5530087ab918d28c6ad067f2e3cb07c",
+    "link": "https://dl.k8s.io/release/v1.37.3/bin/linux/amd64/kubectl"
+  },
+  {
     "nome": "kubectl v1.37.2 (linux/amd64)",
     "release": "37.2",
     "versione": "1.37.2",
@@ -18,15 +28,5 @@
     "data_ultimo_aggiornamento": "2026-09-23",
     "sha256sum": "65691ff77eb6fa44c908b77a1082c9f092c3b9733b5cefabec0d1104890e21a8",
     "link": "https://dl.k8s.io/release/v1.37.1/bin/linux/amd64/kubectl"
-  },
-  {
-    "nome": "kubectl v1.37.0 (linux/amd64)",
-    "release": "37.0",
-    "versione": "1.37.0",
-    "tipo": "Binary",
-    "dimensione_file": "61.89 MB",
-    "data_ultimo_aggiornamento": "2026-08-26",
-    "sha256sum": "6129359f4e1f3848a5572ccb0b26cf28b8ca08cef38c95a765b2f64a2c961a2f",
-    "link": "https://dl.k8s.io/release/v1.37.0/bin/linux/amd64/kubectl"
   }
 ]

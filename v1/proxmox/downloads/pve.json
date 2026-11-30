@@ -1,5 +1,15 @@
 [
   {
+    "nome": "Proxmox VE 9.3 ISO",
+    "release": "9.3",
+    "versione": "9.3-1",
+    "tipo": "ISO",
+    "dimensione_file": "1.81 GB",
+    "data_ultimo_aggiornamento": "2026-11-25",
+    "sha256sum": "cc4fc97b9ac3a5712ad5b665195753571923a18e11f5c2ebb113fdc29a50bd36",
+    "link": "https://enterprise.proxmox.com/iso/proxmox-ve_9.3-1.iso"
+  },
+  {
     "nome": "Proxmox VE 9.2 ISO",
     "release": "9.2",
     "versione": "9.2-1",

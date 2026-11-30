@@ -1,5 +1,40 @@
 [
    {
+      "Nome Release": "Proxmox VE 9.3.1",
+      "Versione": "9.3.1",
+      "Codename": "pve-9.3.1",
+      "Data Rilascio": "2026-11-30",
+      "End Of Support": "Attualmente in supporto"
+   },
+   {
+      "Nome Release": "Proxmox VE 9.3.0",
+      "Versione": "9.3.0",
+      "Codename": "pve-9.3.0",
+      "Data Rilascio": "2026-11-30",
+      "End Of Support": "Attualmente in supporto"
+   },
+   {
+      "Nome Release": "Proxmox VE 9.2.41",
+      "Versione": "9.2.41",
+      "Codename": "pve-9.2.41",
+      "Data Rilascio": "2026-11-30",
+      "End Of Support": "Attualmente in supporto"
+   },
+   {
+      "Nome Release": "Proxmox VE 9.2.40",
+      "Versione": "9.2.40",
+      "Codename": "pve-9.2.40",
+      "Data Rilascio": "2026-11-30",
+      "End Of Support": "Attualmente in supporto"
+   },
+   {
+      "Nome Release": "Proxmox VE 9.2.39",
+      "Versione": "9.2.39",
+      "Codename": "pve-9.2.39",
+      "Data Rilascio": "2026-11-30",
+      "End Of Support": "Attualmente in supporto"
+   },
+   {
       "Nome Release": "Proxmox VE 9.2.38",
       "Versione": "9.2.38",
       "Codename": "pve-9.2.38",

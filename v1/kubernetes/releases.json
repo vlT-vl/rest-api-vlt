@@ -1,5 +1,12 @@
 [
    {
+      "Nome Release": "Kubernetes 1.37.3",
+      "Versione": "1.37.3",
+      "Codename": "k8s-1.37.3",
+      "Data Rilascio": "2026-11-25",
+      "End Of Support": "2027-10-28"
+   },
+   {
       "Nome Release": "Kubernetes 1.37.2",
       "Versione": "1.37.2",
       "Codename": "k8s-1.37.2",
@@ -19,6 +26,13 @@
       "Codename": "k8s-1.37.0",
       "Data Rilascio": "2026-08-26",
       "End Of Support": "2027-10-28"
+   },
+   {
+      "Nome Release": "Kubernetes 1.36.7",
+      "Versione": "1.36.7",
+      "Codename": "k8s-1.36.7",
+      "Data Rilascio": "2026-11-25",
+      "End Of Support": "2027-06-28"
    },
    {
       "Nome Release": "Kubernetes 1.36.6",
@@ -68,6 +82,13 @@
       "Codename": "k8s-1.36.0",
       "Data Rilascio": "2026-04-22",
       "End Of Support": "2027-06-28"
+   },
+   {
+      "Nome Release": "Kubernetes 1.35.11",
+      "Versione": "1.35.11",
+      "Codename": "k8s-1.35.11",
+      "Data Rilascio": "2026-11-25",
+      "End Of Support": "2027-02-28"
    },
    {
       "Nome Release": "Kubernetes 1.35.10",
