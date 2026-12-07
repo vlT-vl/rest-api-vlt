@@ -1,5 +1,12 @@
 [
    {
+      "Nome Release": "Proxmox Backup Server 4.2.15",
+      "Versione": "4.2.15",
+      "Codename": "pbs-4.2.15",
+      "Data Rilascio": "2026-12-07",
+      "End Of Support": "Attualmente in supporto"
+   },
+   {
       "Nome Release": "Proxmox Backup Server 4.2.14",
       "Versione": "4.2.14",
       "Codename": "pbs-4.2.14",
